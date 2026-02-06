@@ -1,0 +1,213 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#7b0d0d;
+  font-family:'Playfair Display', serif;
+  padding:30px 10px;
+}
+
+.container{
+  background:white;
+  max-width:1100px;
+  margin:20px auto;
+  padding:50px 40px;
+  border-radius:20px;
+  min-height:500px;
+}
+
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  text-align:center;
+}
+
+header h1{
+  font-family:'Great Vibes', cursive;
+  color:#7b0d0d;
+  font-size:42px;
+}
+
+header span{
+  font-weight:bold;
+}
+
+.small{
+  font-size:14px;
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+  margin:40px 0;
+}
+
+.gallery-item{
+  position:relative;
+}
+
+.gallery img{
+  width:100%;
+  border:8px solid #7b0d0d;
+  display:block;
+}
+
+.tag{
+  position:absolute;
+  top:10px;
+  right:10px;
+  background:#7b0d0d;
+  color:white;
+  padding:5px 10px;
+  font-size:12px;
+  border-radius:3px;
+}
+
+.quote{
+  text-align:center;
+  margin:60px 0;
+}
+
+.quote h2{
+  font-family:'Great Vibes', cursive;
+  font-size:38px;
+  color:#7b0d0d;
+}
+
+.music h3{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.music span{
+  font-style:italic;
+}
+
+.cards{
+  display:flex;
+  gap:20px;
+}
+
+.card{
+  flex:1;
+  padding:20px;
+  border:1px solid #7b0d0d;
+  text-align:center;
+}
+
+footer{
+  text-align:center;
+  margin-top:40px;
+  padding-top:20px;
+  border-top:1px solid #ddd;
+  font-size:14px;
+  color:#666;
+}
+
+.credit{
+  color:#7b0d0d;
+  font-weight:bold;
+}
+
+.nav-section{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  text-align:center;
+  margin-bottom:60px;
+  padding-bottom:20px;
+  border-bottom:1px solid #ddd;
+  font-size:13px;
+  color:#999;
+}
+
+.nav-item{
+  flex:1;
+}
+
+.quote-section{
+  text-align:center;
+  margin:80px 0;
+}
+
+.quote-text{
+  font-family:'Great Vibes', cursive;
+  font-size:48px;
+  color:#7b0d0d;
+  font-weight:normal;
+}
+
+.quote-text span{
+  color:#7b0d0d;
+}
+
+.section-title{
+  text-align:center;
+  font-family:'Playfair Display', serif;
+  font-size:28px;
+  color:#999;
+  margin-bottom:40px;
+}
+
+.section-title span{
+  color:#7b0d0d;
+  font-style:italic;
+}
+
+.vinyl-section{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+  margin:40px 0 60px 0;
+}
+
+.vinyl-card{
+  text-align:center;
+  position:relative;
+}
+
+.vinyl-img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:15px;
+}
+
+.vinyl-info{
+  padding:0 10px;
+}
+
+.vinyl-text{
+  font-size:13px;
+  color:#666;
+  line-height:1.6;
+}
+
+.page-nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:40px;
+  padding-top:20px;
+  border-top:1px solid #ddd;
+}
+
+.page-number{
+  font-size:13px;
+  color:#999;
+  flex:1;
+  text-align:center;
+}
+
+button{
+  background:none;
+  border:none;
+  cursor:pointer;
+  font-size:13px;
+  color:#999;
+  padding:5px 15px;
+}
